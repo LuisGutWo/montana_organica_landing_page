@@ -102,11 +102,11 @@ export default function PieDePagina() {
         </p>
         <p>
           <a
-            href="https://www.lagmedia.dev/"
+            href="https://www.guwo.cl/"
             target="_blank"
             rel="noreferrer noopener"
           >
-            Desarrollado por Lagmedia
+            Desarrollado por Guwo Studio
           </a>
         </p>
       </div>
