@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import PropTypes from "prop-types";
 import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
@@ -165,6 +166,11 @@ export default function Contacto() {
 
           <p className="formulario-pista instrumento">
             WhatsApp abre el chat con el mensaje escrito; el correo abre tu gestor.
+          </p>
+
+          <p className="formulario-privacidad">
+            Esta página no guarda lo que escribes; lo usaremos solo para responderte.{" "}
+            <Link href="/privacidad">Política de privacidad</Link>
           </p>
 
           <div className="formulario-acciones">

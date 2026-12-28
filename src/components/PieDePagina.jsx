@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { ArrowUp, MessageCircle } from "lucide-react";
 import Marca from "../assets/images/montana-organica-500x500.webp";
@@ -99,6 +100,9 @@ export default function PieDePagina() {
       <div className="pie-firma instrumento">
         <p className="pie-copyright">
           © {new Date().getFullYear()} Copyright Montaña Orgánica
+        </p>
+        <p>
+          <Link href="/privacidad">Política de privacidad</Link>
         </p>
         <p>
           <a
