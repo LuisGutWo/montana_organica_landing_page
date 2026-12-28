@@ -1,12 +1,13 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 
 /**
  * El aviso dice lo que de verdad ocurre: esta página no lleva analítica ni
  * rastreadores, y el único dato que guarda es esta misma preferencia, en el
- * navegador. El aviso anterior enlazaba a una «Política de Cookies» que no
- * existe; un enlace muerto en un aviso legal es peor que no ponerlo.
+ * navegador. El detalle está en /privacidad; si cambia lo que se guarda, cambian
+ * los dos textos juntos.
  */
 const CLAVE = "mo-aviso-almacenamiento";
 
@@ -36,7 +37,7 @@ export default function AvisoCookies() {
     <aside className="aviso" role="note" aria-label="Aviso de almacenamiento">
       <p>
         Esta página no usa analítica ni rastreadores. Sólo guarda en tu navegador que ya
-        viste este aviso.
+        viste este aviso. <Link href="/privacidad">Política de privacidad</Link>
       </p>
       <button type="button" className="accion" onClick={aceptar}>
         Entendido
